@@ -1,0 +1,20 @@
+{% extends "master.html" %}
+
+{% block title %}
+  My Tennis Club
+{% endblock %}
+
+
+{% block content %}
+  <div class="container py-4">
+    <h1 class="display-6 mb-3">My Tennis Club</h1>
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Members</h5>
+        <p class="card-text">Check out the full list of members.</p>
+        <a href="{% url 'all' %}" class="btn btn-primary">View members</a>
+      </div>
+    </div>
+  </div>
+{% endblock %}
+

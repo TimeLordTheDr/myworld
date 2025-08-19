@@ -1,0 +1,25 @@
+{% load static %}
+
+{% load django_bootstrap5 %}
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>{% block title %}{% endblock %}</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% bootstrap_css %}
+  <link rel="stylesheet" href="{% static 'mystyles.css' %}">
+</head>
+<body>
+
+{% block content %}
+{% endblock %}
+
+
+{% bootstrap_javascript %}
+
+
+</body>
+</html>
+

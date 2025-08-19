@@ -1,0 +1,23 @@
+{% extends 'master.html' %}
+
+{% block title %}Hello{% endblock %}
+
+{% block content %}
+  <div class="container py-4">
+    <h1 class="display-6">Hello World!</h1>
+    <p>Welcome to my first Django project!</p>
+    <p>Go to <a href="{% url 'all' %}">All</a></p>
+
+    <ul class="list-group mt-3">
+      {% for x in mymembers %}
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <span>{{ x.first_name }} {{ x.last_name }}</span>
+          <a class="btn btn-sm btn-primary" href="{% url 'details' x.id %}">Details</a>
+        </li>
+      {% empty %}
+        <li class="list-group-item">No members yet.</li>
+      {% endfor %}
+    </ul>
+  </div>
+{% endblock %}
+

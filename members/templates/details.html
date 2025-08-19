@@ -1,0 +1,31 @@
+{% extends 'master.html' %}
+
+
+
+
+{% block title %}
+    Personal Page: {{ mymember.first_name }} {{ mymember.last_name }}
+{% endblock title %}
+    
+
+
+
+
+{% block content %}
+  <div class="container py-4">
+    <div class="card">
+      <div class="card-body">
+        <h1 class="h4">{{ mymember.first_name }} {{ mymember.last_name }}</h1>
+        <div class="mt-3">
+          <a class="btn btn-secondary" href="{% url 'all' %}">Back to all</a>
+          <a class="btn btn-outline-primary" href="{% url 'main' %}">Home</a>
+          <a class="btn btn-outline-secondary" href="{% url 'edit_member' mymember.id %}">Edit</a>
+          <a class="btn btn-outline-danger" href="{% url 'delete_member' mymember.id %}">Delete</a>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock content %}
+    
+
+
